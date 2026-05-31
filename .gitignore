@@ -1,0 +1,7 @@
+/u64ctl
+/bin/
+*.out
+*.prg
+# Claude Code local settings
+.claude/
+.DS_Store
